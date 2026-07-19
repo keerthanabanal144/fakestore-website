@@ -16,7 +16,7 @@ function HeroSection(){
 }
 const styles = {
     hero : {
-        backgroundImage : "url('https://content.jdmagicbox.com/comp/thiruvananthapuram/j8/0471px471.x471.191229024314.a4j8/catalogue/linen-club-plamood-thiruvananthapuram-linen-club-c9s81ci4j5.jpg')",
+        backgroundImage : "url('https://content.jdmagicbox.com/comp/def_content/women-boutiques/shutterstock-589577570-women-boutiques-8-bt56s.jpg?clr=')",
         width: "100%",
         height : "85vh",
         backgroundRepeat : "no-repeat",
